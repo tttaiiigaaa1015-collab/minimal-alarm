@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alarm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="clock" id="clock">00:00:00</div>
+
+    <div class="add-alarm">
+      <input type="time" id="timeInput">
+      <input type="text" id="labelInput" placeholder="Label (optional)">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="alarmList"></ul>
+  </div>
+
+  <div class="overlay" id="overlay">
+    <div class="alert-box">
+      <div class="bell">🔔</div>
+      <div class="alert-label" id="alertLabel"></div>
+      <div class="alert-time" id="alertTime"></div>
+      <button id="dismissBtn">Dismiss</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
